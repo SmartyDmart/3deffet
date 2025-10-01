@@ -1,0 +1,28 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  background: radial-gradient(1200px 800px at 70% 20%, #0b1220 0%, #060a12 45%, #04070d 100%);
+  color: #a8b2d1;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+#app {
+  position: fixed;
+  inset: 0;
+}
+
+.hint {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: #8ea0c6;
+  opacity: 0.8;
+  user-select: none;
+}
+
+canvas { display: block; }
+
+
